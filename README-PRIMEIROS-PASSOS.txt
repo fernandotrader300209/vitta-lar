@@ -11,7 +11,7 @@ REQUISITOS
 2) Abra essa pasta no Visual Studio Code.
 
 3) No VS Code, abra Terminal > New Terminal.
-
+ 
 4) Execute:
    npm install
 
